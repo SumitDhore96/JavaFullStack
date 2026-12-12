@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class ssInvoice {
+public class Invoice {
 
     // Method to read a valid integer
     static int readInteger(Scanner sc, String message) {
