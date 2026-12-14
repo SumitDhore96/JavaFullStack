@@ -11,5 +11,6 @@
         "JavaLearning",
         "JDBC/JDBC_Vehicle_mgt_Project/src/main/java/com/techforge/jdbc",
         "JDBC/JDBC_Vehicle_mgt_Project/src/main/java/com/sumit/jdbc"
-    ]
+    ],
+    "java.debug.settings.onBuildFailureProceed": true
 }
